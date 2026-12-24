@@ -1,0 +1,7 @@
+Asset,Service,Port,State
+desk-01,Updates,443,Running
+desk-01,Print,631,Stopped
+desk-02,Print,631,Running
+desk-02,Updates,443,Running
+desk-03,Metrics,9100,Running
+desk-03,Updates,443,Running

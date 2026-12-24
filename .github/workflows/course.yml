@@ -1,0 +1,17 @@
+name: Course
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  lessons:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - shell: pwsh
+        run: ./Test-Course.ps1
