@@ -1,0 +1,6 @@
+Device,Action,Count
+desk-01,Denied,2
+desk-02,Allowed,20
+desk-03,Denied,10
+desk-01,Denied,3
+desk-04,Allowed,1

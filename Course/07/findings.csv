@@ -1,0 +1,7 @@
+Finding,Asset,Severity,State,Owner
+F01,desk-01,Medium,Open,Support
+F02,desk-02,Critical,Closed,Support
+F03,desk-02,High,Open,Support
+F04,app-01,Critical,Open,Platform
+F05,app-01,High,Open,Platform
+F06,app-02,High,Open,Platform

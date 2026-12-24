@@ -1,0 +1,4 @@
+interface:
+  display_name: "Issue Team"
+  short_description: "Coordinate course authors and reviewers via GitHub issues"
+  default_prompt: "Use $issue-team to plan a dry run for the open course issues."

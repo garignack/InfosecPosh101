@@ -1,0 +1,2 @@
+Course/03/sample.txt -text
+Course/**/*.ps1 text eol=lf

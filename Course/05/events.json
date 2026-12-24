@@ -1,0 +1,5 @@
+[
+  {"id":101,"action":"Login","outcome":"Denied","email":"alex@example.test","detail":{"token":"demo-only"}},
+  {"id":102,"action":"Export","outcome":"Allowed","email":"lee@example.test","note":"Sample customer 42"},
+  {"id":103,"action":"Login","outcome":"Allowed","extra":"unknown field"}
+]
