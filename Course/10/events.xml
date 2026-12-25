@@ -1,0 +1,57 @@
+<Events>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System>
+      <Provider Name="Microsoft-Windows-Security-Auditing" />
+      <EventID>4625</EventID>
+      <TimeCreated SystemTime="2026-01-10T10:01:00Z" />
+      <EventRecordID>101</EventRecordID>
+      <Channel>Security</Channel>
+      <Computer>desk-01</Computer>
+    </System>
+    <EventData><Data Name="TargetUserName">alex</Data></EventData>
+  </Event>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System>
+      <Provider Name="Microsoft-Windows-Security-Auditing" />
+      <EventID>4625</EventID>
+      <TimeCreated SystemTime="2026-01-10T10:02:00Z" />
+      <EventRecordID>102</EventRecordID>
+      <Channel>Security</Channel>
+      <Computer>desk-02</Computer>
+    </System>
+    <EventData><Data Name="TargetUserName">sam</Data></EventData>
+  </Event>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System>
+      <Provider Name="Microsoft-Windows-Security-Auditing" />
+      <EventID>4625</EventID>
+      <TimeCreated SystemTime="2026-01-10T10:03:00Z" />
+      <EventRecordID>103</EventRecordID>
+      <Channel>Security</Channel>
+      <Computer>desk-01</Computer>
+    </System>
+    <EventData><Data Name="TargetUserName">alex</Data></EventData>
+  </Event>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System>
+      <Provider Name="Microsoft-Windows-Security-Auditing" />
+      <EventID>4624</EventID>
+      <TimeCreated SystemTime="2026-01-10T10:04:00Z" />
+      <EventRecordID>104</EventRecordID>
+      <Channel>Security</Channel>
+      <Computer>desk-01</Computer>
+    </System>
+    <EventData><Data Name="TargetUserName">alex</Data></EventData>
+  </Event>
+  <Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+    <System>
+      <Provider Name="Microsoft-Windows-Security-Auditing" />
+      <EventID>4624</EventID>
+      <TimeCreated SystemTime="2026-01-10T10:05:00Z" />
+      <EventRecordID>105</EventRecordID>
+      <Channel>Security</Channel>
+      <Computer>desk-02</Computer>
+    </System>
+    <EventData><Data Name="TargetUserName">lee</Data></EventData>
+  </Event>
+</Events>

@@ -1,6 +1,6 @@
 # InfosecPosh101
 
-Learn PowerShell by investigating synthetic security events. Start with a CSV, then combine two reports into an incident brief. All nine lessons run offline with PowerShell 7.4 or newer. No extra modules or administrator rights are needed.
+Learn PowerShell by investigating synthetic security events. Start with a CSV, then combine two reports into an incident brief. All ten core exercises run offline with PowerShell 7.4 or newer. No extra modules or administrator rights are needed.
 
 ## First five minutes
 
@@ -17,7 +17,7 @@ Only desk-03 clears the threshold with 10 events. Each row represents a batch. C
 
 ## Learning path
 
-Read the linked instructions, try the exercise, inspect Run.ps1 and run Test.ps1. Examples in 01–03 start inside the lesson folder. For 04–09 return to the repository root.
+Read the linked instructions, try the exercise, inspect Run.ps1 and run Test.ps1. Examples in 01–03 start inside the lesson folder. For 04–10 return to the repository root.
 
 | Lesson | Question | PowerShell practice |
 | --- | --- | --- |
@@ -30,8 +30,9 @@ Read the linked instructions, try the exercise, inspect Run.ps1 and run Test.ps1
 | [07 · Triage](Course/07/) | Which findings should we investigate first? | Filter and sort tickets |
 | [08 · Logs](Course/08/) | Where did denials occur? | Summarize records by asset |
 | [09 · Incident brief](Course/09/) | Which assets have both findings and denials? | Join reports without double counting |
+| [10 · Windows event logs](Course/10/) | Which logon events warrant a closer look? | Filter synthetic events and query saved Windows logs with `Get-WinEvent` |
 
-Run `./Test-Course.ps1` from the root. Expect nine PASS lines. For a single lesson run e.g. `./Course/05/Test.ps1`. Individual tests can succeed silently.
+Run `./Test-Course.ps1` from the root. Expect ten PASS lines. For a single lesson run e.g. `./Course/05/Test.ps1`. Individual tests can succeed silently.
 
 ## Build a lesson with agents
 

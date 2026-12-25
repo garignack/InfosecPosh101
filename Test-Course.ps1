@@ -1,7 +1,7 @@
 #requires -Version 7.4
 $ErrorActionPreference = 'Stop'
 $lessons = Get-ChildItem -LiteralPath "$PSScriptRoot/Course" -Directory | Sort-Object Name
-foreach ($id in 1..9) {
+foreach ($id in 1..10) {
     if ('{0:00}' -f $id -notin $lessons.Name) { throw "Missing lesson $id" }
 }
 foreach ($lesson in $lessons) {
